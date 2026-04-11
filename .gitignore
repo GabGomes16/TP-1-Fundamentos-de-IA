@@ -1,0 +1,4 @@
+# Arquivos compilados e temporários do Python
+__pycache__/
+*.py[cod]
+*$py.class
